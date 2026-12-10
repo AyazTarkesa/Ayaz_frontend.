@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova - Build Something Great</title>
+
+  <!-- Tailwind CSS 4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- AOS Library-->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #635bff;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <header class="w-full border-b border-gray-100">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#" class="text-2xl font-bold text-brand">nova.</a>
+
+      <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+        <a href="#home" class="hover:text-brand">Home</a>
+        <a href="#features" class="hover:text-brand">Features</a>
+        <a href="#about" class="hover:text-brand">About</a>
+        <a href="contact.html" class="hover:text-brand">Contact</a>
+      </div>
+
+      <a href="#contact"
+        class="bg-brand text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition">
+        Get Started
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+    <div class="max-w-7xl mx-auto px-6 py-24 md:py-32 grid md:grid-cols-2 gap-14 items-center">
+
+      <div data-aos="fade-right">
+        <span class="inline-block bg-indigo-100 text-brand px-4 py-2 rounded-full text-sm font-semibold mb-6">
+          ✨ Welcome to Nova
+        </span>
+
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight">
+          Build your ideas into
+          <span class="text-brand">reality.</span>
+        </h1>
+
+        <p class="mt-6 text-lg text-gray-600 leading-relaxed max-w-lg">
+          Create amazing digital experiences with smart tools,
+          beautiful designs, and everything you need to grow.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-9">
+          <a href="#features"
+            class="bg-brand text-white px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition">
+            Explore More →
+          </a>
+
+          <a href="#about"
+            class="border border-gray-300 px-7 py-3.5 rounded-xl font-semibold hover:bg-gray-50 transition">
+            Learn More
+          </a>
+        </div>
+
+        <div class="mt-10 flex items-center gap-4">
+          <div class="flex -space-x-3">
+            <div class="w-10 h-10 rounded-full bg-orange-300 border-2 border-white"></div>
+            <div class="w-10 h-10 rounded-full bg-purple-300 border-2 border-white"></div>
+            <div class="w-10 h-10 rounded-full bg-blue-300 border-2 border-white"></div>
+          </div>
+          <p class="text-sm text-gray-500">
+            Made for ambitious creators
+          </p>
+        </div>
+      </div>
+
+      <div class="relative" data-aos="fade-left">
+        <div class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-3 shadow-2xl">
+          <div class="bg-white rounded-2xl p-6 md:p-8 min-h-80">
+            <div class="flex justify-between items-center mb-8">
+              <div>
+                <p class="text-gray-400 text-sm">Your Dashboard</p>
+                <h3 class="text-2xl font-bold mt-1">Welcome back!</h3>
+              </div>
+              <div class="bg-indigo-100 text-brand p-3 rounded-xl">✦</div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-indigo-50 p-5 rounded-xl">
+                <p class="text-sm text-gray-500">Projects</p>
+                <h2 class="text-3xl font-bold mt-2">24</h2>
+                <p class="text-green-600 text-xs mt-2">↑ 12% growth</p>
+              </div>
+              <div class="bg-purple-50 p-5 rounded-xl">
+                <p class="text-sm text-gray-500">Progress</p>
+                <h2 class="text-3xl font-bold mt-2">86%</h2>
+                <p class="text-green-600 text-xs mt-2">↑ 8% growth</p>
+              </div>
+            </div>
+
+            <div class="mt-5 bg-gray-50 p-5 rounded-xl">
+              <div class="flex justify-between mb-4">
+                <span class="font-semibold">Weekly performance</span>
+                <span class="text-brand text-sm">This week</span>
+              </div>
+              <div class="flex items-end gap-3 h-24">
+                <div class="bg-indigo-200 rounded-t-lg flex-1 h-[40%]"></div>
+                <div class="bg-indigo-300 rounded-t-lg flex-1 h-[65%]"></div>
+                <div class="bg-indigo-400 rounded-t-lg flex-1 h-[50%]"></div>
+                <div class="bg-brand rounded-t-lg flex-1 h-[90%]"></div>
+                <div class="bg-indigo-300 rounded-t-lg flex-1 h-[70%]"></div>
+                <div class="bg-indigo-400 rounded-t-lg flex-1 h-[80%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-24 px-6" data-aos="fade-up">
+    < class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-brand font-semibold">OUR FEATURES</span>
+        <h2 class="text-4xl md:text-5xl font-bold mt-4">
+          Everything you need to succeed
+        </h2>
+        <p class="text-gray-500 mt-5">
+          Powerful features designed to make your work easier and more productive.
+        </p>
+      </div>
+
+     <div class="grid md:grid-cols-3 gap-7 mt-16">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10" class="p-0 border border-gray-100 rounded-2xl hover:shadow-xl transition img1">
+          
+        </img>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBB4LQTn0vRq4ydPLp-uTj_lEUHOHYWUU18JlCq5KuMw&s=10" class="p-0 border border-gray-100 rounded-2xl hover:shadow-xl transition img2">
+          
+        </img>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxG4UWPFBuGmrVQ_j_4ItCFBMONB-eDxDbe6BsD-I1ag&s=10" class="p-0 border border-gray-100 rounded-2xl hover:shadow-xl transition img3">
+          
+        </img>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-gray-50 py-24 px-6" data-aos="fade-up">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+      <div data-aos="fade-left">
+        <span class="text-brand font-semibold">ABOUT NOVA</span>
+        <h2 class="text-4xl md:text-5xl font-bold mt-4 leading-tight">
+          A better way to bring your vision to life.
+        </h2>
+        <p class="text-gray-600 mt-6 leading-relaxed">
+          We believe great ideas deserve great tools. Nova helps creators
+          and businesses turn ambitious plans into meaningful results.
+        </p>
+        <a href="#contact"
+          class="inline-block mt-8 bg-brand text-white px-7 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+          Discover More →
+        </a>
+      </div>
+
+      <div class="bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-12 text-white">
+        <h3 class="text-3xl font-bold">Think bigger.</h3>
+        <p class="mt-4 text-indigo-100">
+          Create without limits. Build with confidence. Grow with purpose.
+        </p>
+        <div class="grid grid-cols-2 gap-6 mt-12">
+          <div>
+            <h4 class="text-4xl font-bold">100%</h4>
+            <p class="text-indigo-100 mt-2 text-sm">Creative freedom</p>
+          </div>
+          <div>
+            <h4 class="text-4xl font-bold">24/7</h4>
+            <p class="text-indigo-100 mt-2 text-sm">Always available</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="py-24 px-6" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto bg-indigo-600 rounded-3xl p-10 md:p-16 text-center text-white">
+      <h2 class="text-4xl md:text-5xl font-bold">
+        Ready to get started?
+      </h2>
+      <p class="text-indigo-100 mt-5 max-w-xl mx-auto">
+        Take the first step toward building something extraordinary.
+      </p>
+      <a href="mailto:hello@example.com"
+        class="inline-block bg-white text-indigo-600 px-8 py-4 rounded-xl font-bold mt-8 hover:bg-gray-100 transition">
+        Contact Us →
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-100 py-8 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-5">
+      <a href="#" class="text-2xl font-bold text-brand">nova.</a>
+      <p class="text-gray-500 text-sm">
+        © 2026 Nova. All rights reserved.
+      </p>
+      <div class="flex gap-6 text-sm text-gray-500">
+        <a href="#" class="hover:text-brand">Privacy</a>
+        <a href="#" class="hover:text-brand">Terms</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  AOS.init();
+</script>
+
+</body>
+</html>

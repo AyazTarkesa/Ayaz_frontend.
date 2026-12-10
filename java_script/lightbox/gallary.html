@@ -1,0 +1,66 @@
+
+<!-- Image Gallery -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSICmPX7HVrXVG2gS_IWLY_caJf42RHkS3GgaBlU_cUAQ&s=10" class="gallery-img w-full h-64 object-cover rounded-xl cursor-pointer">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBB4LQTn0vRq4ydPLp-uTj_lEUHOHYWUU18JlCq5KuMw&s=10" class="gallery-img w-full h-64 object-cover rounded-xl cursor-pointer">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxG4UWPFBuGmrVQ_j_4ItCFBMONB-eDxDbe6BsD-I1ag&s=10" class="gallery-img w-full h-64 object-cover rounded-xl cursor-pointer">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50 p-5">
+
+  <button id="close" class="absolute top-5 right-7 text-white text-5xl">&times;</button>
+
+  <button id="prev" class="absolute left-5 text-white text-4xl">&#10094;</button>
+
+  <img id="preview" class="max-w-[85%] max-h-[85vh] object-contain rounded-xl">
+
+  <button id="next" class="absolute right-5 text-white text-4xl">&#10095;</button>
+
+</div>
+
+<script>
+const gallery = document.querySelectorAll(".gallery-img");
+const lightbox = document.getElementById("lightbox");
+const preview = document.getElementById("preview");
+
+let index = 0;
+
+function showImage(i) {
+  index = (i + gallery.length) % gallery.length;
+  preview.src = gallery[index].src;
+  preview.alt = gallery[index].alt || "Gallery image";
+}
+
+gallery.forEach((img, i) => {
+  img.addEventListener("click", () => {
+    showImage(i);
+    lightbox.classList.remove("hidden");
+    lightbox.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  });
+});
+
+document.getElementById("next").onclick = () => showImage(index + 1);
+document.getElementById("prev").onclick = () => showImage(index - 1);
+
+function closeLightbox() {
+  lightbox.classList.add("hidden");
+  lightbox.classList.remove("flex");
+  document.body.style.overflow = "";
+}
+
+document.getElementById("close").onclick = closeLightbox;
+
+lightbox.addEventListener("click", (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (lightbox.classList.contains("hidden")) return;
+
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowRight") showImage(index + 1);
+  if (e.key === "ArrowLeft") showImage(index - 1);
+});
+</script>

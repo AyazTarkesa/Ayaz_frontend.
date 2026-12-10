@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Nova</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #635bff;
+    }
+  </style>
+
+<script src="contact.js"></script>
+</head>
+
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <header class="border-b border-gray-100">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-brand">nova.</a>
+
+      <div class="hidden md:flex gap-8 text-sm font-medium text-gray-600">
+        <a href="index.html" class="hover:text-brand">Home</a>
+        <a href="index.html#features" class="hover:text-brand">Features</a>
+        <a href="index.html#about" class="hover:text-brand">About</a>
+        <a href="contact.html" class="text-brand">Contact</a>
+      </div>
+
+      <a href="contact.html"
+        class="bg-brand text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700">
+        Get Started
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-20">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <span class="bg-indigo-100 text-brand px-4 py-2 rounded-full text-sm font-semibold">
+        GET IN TOUCH
+      </span>
+
+      <h1 class="text-5xl md:text-6xl font-bold mt-7">
+        Let's start a <span class="text-brand">conversation.</span>
+      </h1>
+
+      <p class="text-gray-600 text-lg mt-6 max-w-2xl mx-auto">
+        Have a question, an idea, or need help? We'd love to hear from you.
+        Send us a message and let's make something great together.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14">
+
+      <!-- Contact Information -->
+      <div>
+        <span class="text-brand font-semibold">CONTACT INFORMATION</span>
+
+        <h2 class="text-4xl font-bold mt-4">
+          We'd love to hear from you.
+        </h2>
+
+        <p class="text-gray-500 mt-5 leading-relaxed max-w-lg">
+          Our friendly team is always ready to help. Reach out to us
+          using any of the contact details below.
+        </p>
+
+        <div class="mt-10 space-y-7">
+
+          <!-- Email -->
+          <div class="flex items-start gap-5">
+            <div class="w-14 h-14 shrink-0 bg-indigo-100 text-brand rounded-xl flex items-center justify-center text-2xl">
+              ✉
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Email Us</h3>
+              <p class="text-gray-500 mt-1">hello@example.com</p>
+              <p class="text-gray-400 text-sm mt-1">Send us an email anytime.</p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="flex items-start gap-5">
+            <div class="w-14 h-14 shrink-0 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-2xl">
+              ☎
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Call Us</h3>
+              <p class="text-gray-500 mt-1">+91 98765 43210</p>
+              <p class="text-gray-400 text-sm mt-1">Monday – Friday, 9 AM – 6 PM.</p>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="flex items-start gap-5">
+            <div class="w-14 h-14 shrink-0 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-2xl">
+              📍
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Our Location</h3>
+              <p class="text-gray-500 mt-1">Your Business Address</p>
+              <p class="text-gray-400 text-sm mt-1">India</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Social Links -->
+        <div class="mt-12">
+          <h3 class="font-bold mb-4">Follow Us</h3>
+          <div class="flex gap-3">
+            <a href="#" class="w-11 h-11 rounded-xl bg-gray-100 hover:bg-brand hover:text-white flex items-center justify-center font-bold">f</a>
+            <a href="#" class="w-11 h-11 rounded-xl bg-gray-100 hover:bg-brand hover:text-white flex items-center justify-center font-bold">in</a>
+            <a href="#" class="w-11 h-11 rounded-xl bg-gray-100 hover:bg-brand hover:text-white flex items-center justify-center font-bold">X</a>
+            <a href="#" class="w-11 h-11 rounded-xl bg-gray-100 hover:bg-brand hover:text-white flex items-center justify-center font-bold">◎</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-white border border-gray-100 shadow-xl shadow-gray-100 rounded-3xl p-7 md:p-10">
+        <h2 class="text-2xl font-bold">Send us a message</h2>
+        <p class="text-gray-500 text-sm mt-2">
+          Fill out the form below and we'll get back to you.
+        </p>
+
+        <form action="#" method="POST" class="mt-8 space-y-5" name="frm" onsubmit="return vaildation()">
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="firstName" class="block text-sm font-semibold mb-2">First Name</label>
+              <input id="fnm" name="fnm" type="text"
+                placeholder="John" 
+                
+                class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100">
+            </div>
+
+            <div>
+              <label for="lastName" class="block text-sm font-semibold mb-2">Last Name</label>
+              <input id="lnm" name="lnm" type="text"
+                placeholder="Doe" 
+                
+                class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100">
+            </div>
+          </div>
+
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-2">Email Address</label>
+            <input id="email" name="email" type="email"
+              placeholder="john@example.com"
+              
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100">
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-semibold mb-2">Phone Number</label>
+            <input id="phone" name="phone" type="number"
+              placeholder="+91 98765 43210"
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100">
+          </div>
+
+          <div>
+            <label for="subject" class="block text-sm font-semibold mb-2">Subject</label>
+            <select id="subject" name="subject" required
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100 bg-white">
+              <option value="">Select a subject</option>
+              <option>General Inquiry</option>
+              <option>Technical Support</option>
+              <option>Business Partnership</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-semibold mb-2">Your Message</label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Write your message here..."
+              
+              class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-brand focus:ring-2 focus:ring-indigo-100 resize-none"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full bg-brand text-white py-4 rounded-xl font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+            Send Message →
+          </button>
+
+          <p class="text-xs text-gray-400 text-center">
+            By submitting this form, you agree to our Privacy Policy.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-gray-50 py-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="text-brand font-semibold">FAQ</span>
+      <h2 class="text-4xl font-bold mt-4">Frequently Asked Questions</h2>
+
+      <div class="text-left mt-12 space-y-4">
+
+        <details class="bg-white p-6 rounded-xl border border-gray-100">
+          <summary class="font-semibold cursor-pointer">
+            How can I contact your team?
+          </summary>
+          <p class="text-gray-500 mt-4">
+            You can contact us using the form above or by email.
+          </p>
+        </details>
+
+        <details class="bg-white p-6 rounded-xl border border-gray-100">
+          <summary class="font-semibold cursor-pointer">
+            How long does it take to get a response?
+          </summary>
+          <p class="text-gray-500 mt-4">
+            We aim to respond within 1–2 business days.
+          </p>
+        </details>
+
+        <details class="bg-white p-6 rounded-xl border border-gray-100">
+          <summary class="font-semibold cursor-pointer">
+            Can I discuss a business partnership?
+          </summary>
+          <p class="text-gray-500 mt-4">
+            Absolutely! Select Business Partnership in the contact form.
+          </p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-100 py-8 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-5">
+      <a href="index.html" class="text-2xl font-bold text-brand">nova.</a>
+
+      <p class="text-gray-500 text-sm">
+        © 2026 Nova. All rights reserved.
+      </p>
+
+      <div class="flex gap-6 text-sm text-gray-500">
+        <a href="#" class="hover:text-brand">Privacy</a>
+        <a href="#" class="hover:text-brand">Terms</a>
+        <a href="contact.html" class="hover:text-brand">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
