@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cv.css">
+</head>
+
+<body onload="mainFunction()">
+    <div id="loader"></div>
+    <main id="main">
+    <div class="navbar">
+        <nav>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">service</a></li>
+                <li> <a href="#">About</a></li>
+                <li> <a href="#">Contact</a> </li>
+                <button class="menu-btn" id="open-menu" > <img  src="c:\front\java_script\navicon.png">  </button>                
+            </ul>
+        </nav>
+    </div>
+
+    
+     
+    <div class="mobile-menu" id="mmenu">
+        <nav>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">service</a></li>
+                <li> <a href="#">About</a></li>
+                <li> <a href="#">Contact</a> </li>
+            </ul>
+        </nav>
+    </div>
+
+
+    <div class="main">
+    <div class="app">
+        <h1><span>website</span> <br>devlopment</h1>
+        <p>join and grow your career</p>
+        <button id="openModal" >Sign up</button>
+    </div>
+    <div class="img">
+        <img src="https://img.magnific.com/free-vector/user-blue-gradient_78370-4692.jpg?semt=ais_hybrid&w=740&q=80">
+    </div>
+    </div>
+
+    <dialog id="MyModal">
+        <form method="post" action="send.php"    name="frm" id="frm" onsubmit="validForm()">
+            <h1> Login</h1>
+            <div class="form">
+                <div class="info">
+                    <label for="name" id="fname">Name</label>
+                        <input type="text" id="name" name="fname" placeholder="*Enter your name" ><br>
+                        <label for="phone" id="ph">phone</label>
+                        <input type="number" name="mob">
+                        
+                        <label for="email" name="email" > Email</label>
+                      <input type="email" id="email" name="email" placeholder="*Enter your password"><br>
+                        <textarea name="msg"></textarea>
+                            
+                </div>
+
+            <div class="sbtn">
+                <input type="submit" class="fbtn" value="Submit" name="sendbtn">
+            </div>
+            </div>
+        </form>
+    </dialog>
+    </main>
+    <script>
+        const modal = document.getElementById("MyModal");
+        const openModal = document.getElementById("openModal");
+
+            openModal .addEventListener('click',() => 
+            {
+            modal.showModal();
+            });
+
+            function validForm()
+            {
+            if(document.frm.fname.value=="")
+            {
+            alert('Please Enter Your Name')
+            document.frm.fname.focus();
+            return false;    
+            }
+            }
+
+            function mainFunction()
+            {
+                    setTimeout(display,"1500");
+            }
+
+            function display()
+            {
+                    document.getElementById("loader").style="display:none";
+                    document.getElementById("main").style="display:block";
+            }
+
+           const menu = document.getElementById("mmenu");
+           const openMenu = document.getElementById("open-menu")
+
+        openMenu.addEventListener("click",() =>
+        {
+             menu.classList.toggle("active");
+        });
+           {
+            
+
+           }
+
+
+           
+
+    </script>
+</body>
+
+</html>
