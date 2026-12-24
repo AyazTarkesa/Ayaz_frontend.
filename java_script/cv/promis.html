@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let com =false;
+
+        let prom = new Promise(function(resolve, reject)
+    {
+        if(com){
+
+            resolve(" i'm succsessfull ");
+        }else
+        {
+            reject("i'm falid ");
+        }
+    }
+    )
+     // document.write(prom)
+     console.log(prom)
+</script>
+</head>
+<body>
+    
+</body>
+</html>
